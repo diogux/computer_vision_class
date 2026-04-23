@@ -27,8 +27,9 @@ img_name = sys.argv[1].split('/')[2].split('.')[0]
 print(img_name)
 cv2.imwrite(img_name+'_tf.jpg', dst)
 
-img_scaled = cv2.resize(image, None, fx=1, fy=1, interpolation=cv2.INTER_CUBIC)
+img_scaled = cv2.resize(image, None, fx=2, fy=0.5, interpolation=cv2.INTER_CUBIC)
 cv2.namedWindow('Scaled', cv2.WINDOW_NORMAL)
+cv2.imshow('Scaled', img_scaled)
 
 
 cv2.waitKey(0)
